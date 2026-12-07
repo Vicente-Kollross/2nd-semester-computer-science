@@ -1,7 +1,7 @@
 const tabela = document.getElementById("tabelaCorpo");
 
 function carregarDados() {
-  fetch("http://localhost:8000/listar.php")
+  fetch("http://localhost:8000/backend/listar.php")
     .then(response => response.json())
     .then(dados => {
       tabela.innerHTML = dados.map(item => `
@@ -49,7 +49,7 @@ function cadastrar() {
     data: document.getElementById("data").value
   };
 
-  fetch("http://localhost:8000/inserir.php", {
+  fetch("http://localhost:8000/backend/inserir.php", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(dados)
@@ -82,7 +82,7 @@ function editar(botao) {
   const novoValor = prompt("Novo valor:", linha.children[2].textContent);
   if (novoValor === null) return;
 
-  fetch("http://localhost:8000/atualizar.php", {
+  fetch("http://localhost:8000/backend/atualizar.php", {
     method: "PUT",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
@@ -105,9 +105,9 @@ function editar(botao) {
 function deletar(botao) {
   const id = botao.closest("tr").dataset.id;
 
-  if (!confirm("Excluir este registro?")) return;
+  if ( !confirm("Excluir este registro?") ) return;
 
-  fetch("http://localhost:8000/excluir.php", {
+  fetch("http://localhost:8000/backend/excluir.php", {
     method: "DELETE",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ id: id })
