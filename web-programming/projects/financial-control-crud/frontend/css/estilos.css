@@ -1,0 +1,111 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f3f5f8;
+  color: #1c2733;
+}
+
+header {
+  background: #1d4e6b;
+  color: #fff;
+  padding: 16px 24px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 40px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.valores {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  background: #fff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.registros {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.registros label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.registros input,
+.registros select {
+  padding: 8px;
+  border: 1px solid #b8c2cc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  background: #1d4e6b;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #163b52;
+}
+
+.tabelaContainer {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #e2e7ec;
+}
+
+th {
+  background: #e8eef3;
+}
+
+td.entrada {
+  color: #1a7f4b;
+  font-weight: bold;
+}
+
+td.saida {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+td button {
+  margin-right: 6px;
+}
+
+td button.excluir {
+  background: #c0392b;
+}

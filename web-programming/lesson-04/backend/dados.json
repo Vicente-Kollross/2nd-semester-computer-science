@@ -1,0 +1,35 @@
+[
+    {
+        "nome": "Example User 1",
+        "email": "user1@example.com"
+    },
+    {
+        "nome": "Example User 2",
+        "email": "user2@example.com"
+    },
+    {
+    "nome": "Example User 3",
+    "email": "user3@example.com"
+    },
+    {
+        "nome": "Example User 4",
+        "email": "user4@example.com"
+    },
+    {
+    "nome": "Example User 5",
+    "email": "user5@example.com"
+    },
+    {
+    "nome": "Example User 6",
+    "email": "user6@example.com"
+    },
+    {
+    "nome": "Example User 7",
+    "email": "user7@example.com"
+    },
+    {
+    "nome": "Example User 8",
+    "email": "user8@example.com"
+    }
+    
+]

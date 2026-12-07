@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Controle Financeiro</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Meu Controle Financeiro</h1>
+  </header>
+
+  <main>
+    <section class="valores">
+      <p> Entradas: <strong id="totalEntradas">R$ 0,00</strong></p>
+      <p> Saidas: <strong id="totalSaidas">R$ 0,00</strong></p>
+      <p> Saldo: <strong id="saldo">R$ 0,00</strong></p>
+    </section>
+
+    <div class="registros">
+      <div>
+        <label>Descrição</label>
+        <input type="text" id="descricao" placeholder="Ex.: Mercado">
+      </div>
+      <div>
+        <label>Valor</label>
+        <input type="number" id="valor" placeholder="0,00">
+      </div>
+      <div>
+        <label>Tipo</label>
+        <select id="tipo">
+          <option>entrada</option>
+          <option>saida</option>
+        </select>
+      </div>
+      <div>
+        <label>Categoria</label>
+        <input type="text" id="categoria" placeholder="Ex.: Alimentação">
+      </div>
+      <div>
+        <label>Data</label>
+        <input type="date" id="data">
+      </div>
+      <button id="botaoCadastrar">Cadastrar</button>
+    </div>
+
+    <div class="tabelaContainer">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Descrição</th>
+            <th>Valor</th>
+            <th>Tipo</th>
+            <th>Categoria</th>
+            <th>Data</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody id="tabelaCorpo"></tbody>
+      </table>
+    </div>
+  </main>
+</body>
+<script src="js/app.js" defer></script>
+</html>
